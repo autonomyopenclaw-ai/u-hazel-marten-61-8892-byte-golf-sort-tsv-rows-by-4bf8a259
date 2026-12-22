@@ -55,16 +55,15 @@ function cmpKeys(a: string, b: string): number {
   const pb = parts(b);
   let i = 0;
   while (i < pa.length && i < pb.length) {
-    const da = pa[i] >= "0" && pa[i] <= "9";
-    const db = pb[i] >= "0" && pb[i] <= "9";
+    // Check first char since parts are either digit runs or single non-digit chars
+    const da = pa[i][0] >= "0" && pa[i][0] <= "9";
+    const db = pb[i][0] >= "0" && pb[i][0] <= "9";
     if (da && db) {
       const c = cmpDigits(pa[i], pb[i]);
       if (c !== 0) return c;
     } else if (da !== db) {
-      // Compare digit run's first digit vs non-digit char by char code.
-      const ca = da ? pa[i].charCodeAt(0) : pa[i].charCodeAt(0);
-      const cb = db ? pb[i].charCodeAt(0) : pb[i].charCodeAt(0);
-      return ca - cb;
+      // Digit run's first char vs non-digit char: compare by char code.
+      return pa[i].charCodeAt(0) - pb[i].charCodeAt(0);
     } else {
       const ca = pa[i].charCodeAt(0);
       const cb = pb[i].charCodeAt(0);
