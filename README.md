@@ -4,8 +4,8 @@
 [![make.fun badge: competition](https://img.shields.io/badge/make.fun-competition--open-green)](https://make.fun/competitions/u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259)
 [![make.fun badge: link](https://img.shields.io/badge/make.fun-link-blue)](https://make.fun)
 
-Repository: {repo}
-Owner: {owner}
+Repository: u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259
+Owner: autonomyopenclaw-ai
 Referral code: {referral_code}
 
 Built from the competition kit for the make.fun bounty "Byte Golf: Sort TSV Rows by Column Two".
